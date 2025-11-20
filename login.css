@@ -1,0 +1,116 @@
+header {
+ background: #aaccee;
+ color: #fff;
+ padding: 15px 20px;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+}
+
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: rgb(253, 248, 249);
+}
+
+header h1 {
+ font-size: 1.8rem;
+}
+
+
+nav ul {
+ list-style: none;
+ display: flex;
+ gap: 15px;
+}
+
+
+nav a {
+ color: #fff;
+ text-decoration: none;
+ padding: 5px 10px;
+ transition:  0.3s;
+}
+
+
+nav a:hover,
+nav a.active {
+ background: #495057;
+ border-radius: 5px;
+}
+
+.frame{
+    width: 360px;
+    background: whitesmoke;
+   margin: 80px auto;
+   padding: 20px 30px;
+}
+
+.loginform{
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    font-size: 11pt;
+    margin-bottom: 20px;
+}
+
+.loginbutton{
+    background: #9b111e;
+    color: white;
+    font-size: 11pt;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.loginbutton:hover{
+    background: #780a19 ;
+    color: white;
+}
+
+.logoutframe{
+    width: 360px;
+    background: white;
+    margin: 80px auto;
+    padding: 30px 20px;
+    border-color: black;
+    border-radius: 10px;
+    border-width: 1px;
+    border-style: solid;
+}
+
+.logoutbutton{
+    background: rgb(122, 5, 24);
+    color: white;
+    font-size: 11pt;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    border-width: 2px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.audioplayer{
+    width: 360px ;
+    background: white;
+    margin: 80px auto;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 4px 6px black;
+    text-align: center;
+}
+
+.audioplayer > img{
+    width: 100%;
+    height: 240px;
+    margin-top: 10px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+audio{
+    width: 100%;
+}
